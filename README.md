@@ -1,2 +1,2 @@
 # personal-portfolio
-Mini project
+Mini project - porfolio
